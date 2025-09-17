@@ -1,0 +1,9 @@
+/home/pedro/Documentos/4SEM-2025-2/PPP/State/ecommerce/src/main/java/negocio/Pedido.java
+/home/pedro/Documentos/4SEM-2025-2/PPP/State/ecommerce/src/main/java/apresentacao/Main.java
+/home/pedro/Documentos/4SEM-2025-2/PPP/State/ecommerce/src/main/java/negocio/EstadoEnviado.java
+/home/pedro/Documentos/4SEM-2025-2/PPP/State/ecommerce/src/main/java/negocio/EstadoPedido.java
+/home/pedro/Documentos/4SEM-2025-2/PPP/State/ecommerce/src/main/java/negocio/EstadoPendente.java
+/home/pedro/Documentos/4SEM-2025-2/PPP/State/ecommerce/src/main/java/negocio/EstadoReceber.java
+/home/pedro/Documentos/4SEM-2025-2/PPP/State/ecommerce/src/main/java/negocio/EstadoCancelado.java
+/home/pedro/Documentos/4SEM-2025-2/PPP/State/ecommerce/src/main/java/negocio/EstadoEntregue.java
+/home/pedro/Documentos/4SEM-2025-2/PPP/State/ecommerce/src/main/java/negocio/EstadoProblemaEntrega.java
